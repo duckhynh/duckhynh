@@ -71,10 +71,10 @@ Hey there! I'm **Pham Duc Hung**, a Software Engineering student at **FPT Univer
 ```text
 I'm a night 🦉
 
-🌞 Morning     14 commits    ██░░░░░░░░░░░░░░░░░░      9.7 %
-🌇 Daytime     39 commits    █████░░░░░░░░░░░░░░░     26.9 %
-🌃 Evening     46 commits    ██████░░░░░░░░░░░░░░     31.7 %
-🌙 Night       46 commits    ██████░░░░░░░░░░░░░░     31.7 %
+🌞 Morning     15 commits    ██░░░░░░░░░░░░░░░░░░     10.3 %
+🌇 Daytime     39 commits    █████░░░░░░░░░░░░░░░     26.7 %
+🌃 Evening     46 commits    ██████░░░░░░░░░░░░░░     31.5 %
+🌙 Night       46 commits    ██████░░░░░░░░░░░░░░     31.5 %
 ```
 <!-- END_SECTION:productivity -->
 
